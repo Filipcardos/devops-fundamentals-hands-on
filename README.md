@@ -41,4 +41,3 @@ Projeto desenvolvido para o desafio **Entendendo na Prática a Cultura DevOps (H
 **Filipe Oliveira Cardoso**
 
 - GitHub: https://github.com/Filipcardos
-- LinkedIn: https://www.linkedin.com
